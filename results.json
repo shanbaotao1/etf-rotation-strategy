@@ -1,11 +1,11 @@
 {
-  "time": "2026-12-22 12:49:00",
-  "data_date": "2026-12-22",
+  "time": "2026-12-23 12:27:39",
+  "data_date": "2026-12-23",
   "regime": "bear",
   "regime_label": "🔴 熊市",
   "max_score": 3,
   "momentum_days": 25,
-  "r2_median": 0.111261,
+  "r2_median": 0.112015,
   "use_weak_pool": true,
   "global_pool_count": 9,
   "pool_count": 29,
@@ -47,10 +47,10 @@
     {
       "code": "159985.XSHE",
       "name": "豆粕ETF",
-      "score": 0.026713,
-      "ann": 0.240093,
-      "r2": 0.111261,
-      "price": 2.238
+      "score": 0.015551,
+      "ann": 0.188595,
+      "r2": 0.082459,
+      "price": 2.223
     },
     {
       "code": "518880.XSHG",
@@ -79,7 +79,7 @@
     {
       "code": "159980.XSHE",
       "name": "有色ETF",
-      "score": -0.102195,
+      "score": -0.074926,
       "reason": "得分≤0"
     },
     {
@@ -89,5 +89,5 @@
       "reason": "得分≤0"
     }
   ],
-  "elapsed_sec": 20.6
+  "elapsed_sec": 21.4
 }
