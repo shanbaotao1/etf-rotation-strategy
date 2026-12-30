@@ -1,56 +1,56 @@
 {
-  "time": "2026-12-29 13:41:27",
-  "data_date": "2026-12-29",
+  "time": "2026-12-30 12:56:52",
+  "data_date": "2026-12-30",
   "regime": "bear",
   "regime_label": "🔴 熊市",
   "max_score": 3,
   "momentum_days": 25,
-  "r2_median": 0.194526,
+  "r2_median": 0.208179,
   "use_weak_pool": true,
   "global_pool_count": 9,
   "pool_count": 29,
   "use_defensive": true,
   "price_type": "收盘价",
   "top_pick": {
-    "code": "513100.XSHG",
-    "name": "纳指ETF",
-    "score": 0.455275,
-    "ann": 1.013772,
-    "r2": 0.44909,
-    "price": 2.225
+    "code": "511090.XSHG",
+    "name": "30年国债ETF",
+    "score": 0.366543,
+    "ann": 0.417151,
+    "r2": 0.878681,
+    "price": 125.784
   },
   "eligible": [
     {
-      "code": "513100.XSHG",
-      "name": "纳指ETF",
-      "score": 0.455275,
-      "ann": 1.013772,
-      "r2": 0.44909,
-      "price": 2.225
-    },
-    {
       "code": "511090.XSHG",
       "name": "30年国债ETF",
-      "score": 0.341211,
-      "ann": 0.394981,
-      "r2": 0.863866,
-      "price": 125.125
+      "score": 0.366543,
+      "ann": 0.417151,
+      "r2": 0.878681,
+      "price": 125.784
     },
     {
-      "code": "513520.XSHG",
-      "name": "日经ETF",
-      "score": 0.019902,
-      "ann": 0.208995,
-      "r2": 0.095227,
-      "price": 2.024
+      "code": "513100.XSHG",
+      "name": "纳指ETF",
+      "score": 0.366442,
+      "ann": 0.892535,
+      "r2": 0.410564,
+      "price": 2.207
     },
     {
       "code": "513030.XSHG",
       "name": "德国ETF",
-      "score": 0.014519,
-      "ann": 0.20781,
-      "r2": 0.069867,
-      "price": 1.723
+      "score": 0.011943,
+      "ann": 0.200723,
+      "r2": 0.059502,
+      "price": 1.717
+    },
+    {
+      "code": "513520.XSHG",
+      "name": "日经ETF",
+      "score": 0.01046,
+      "ann": 0.17106,
+      "r2": 0.061148,
+      "price": 2.028
     }
   ],
   "excluded": [
@@ -69,21 +69,21 @@
     {
       "code": "511260.XSHG",
       "name": "10年国债ETF",
-      "score": -0.037412,
+      "score": -0.052604,
       "reason": "得分≤0"
     },
     {
       "code": "518880.XSHG",
       "name": "黄金ETF",
-      "score": 0.00168,
-      "reason": "R²≤0(-0.0148)"
+      "score": -0.034355,
+      "reason": "得分≤0"
     },
     {
       "code": "563020.XSHG",
       "name": "红利低波ETF",
-      "score": -0.006038,
-      "reason": "得分≤0"
+      "score": -0.001131,
+      "reason": "R²≤0(-0.0216)"
     }
   ],
-  "elapsed_sec": 20.5
+  "elapsed_sec": 21.3
 }
